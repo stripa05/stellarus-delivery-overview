@@ -4,10 +4,10 @@ React dashboard with company delivery signals, team queues, performance, initiat
 
 ## Run the demo
 
-Install Node.js **24.x** (recorded in `.nvmrc`). Use npm and `package-lock.json` for this portable build. These changes are on the review branch until merged into `main`:
+Install Node.js **24.x** (recorded in `.nvmrc`). Use npm and `package-lock.json` for this portable build.
 
 ```sh
-git clone --branch feature/portable-dashboard https://github.com/stripa05/stellarus-delivery-overview.git
+git clone https://github.com/stripa05/stellarus-delivery-overview.git
 cd stellarus-delivery-overview
 npm ci
 npm run dev:sample
