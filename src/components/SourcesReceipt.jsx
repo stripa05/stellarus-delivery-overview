@@ -1,6 +1,6 @@
 import React, { useEffect, useId, useRef, useState } from "react";
 import { flushSync } from "react-dom";
-import dataComposerIcon from "../assets/datascience-small.svg?url";
+import dataComposerIcon from "../../../../../assets/datascience-small.svg?url";
 
 import { sourcePreviewPosition } from "../source-preview.js";
 import { Icon } from "./Icon.jsx";

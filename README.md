@@ -1,29 +1,6 @@
 # Stellarus Delivery Overview
 
-React dashboard with company delivery signals, team queues, performance, initiative drill-downs and dependency mapping.
-
-## Run the demo
-
-Install Node.js **24.x** (recorded in `.nvmrc`). Use npm and `package-lock.json` for this portable build.
-
-```sh
-git clone https://github.com/stripa05/stellarus-delivery-overview.git
-cd stellarus-delivery-overview
-npm ci
-npm run dev:sample
-```
-
-Open the local URL printed by Vite. No Data plugin, Linear account, API key or separate asset directory is required for this React demo. It uses entirely fictional data, a separate app ID and a fixed December 1, 2026 snapshot. The title and page identify it as a demo. Reloading does not fetch Linear data.
-
-```sh
-npm test
-npm run build:sample
-npm run preview
-```
-
-Sample setup creates ignored `src/data.json`. It preserves existing data and refuses to replace an operational snapshot. For authorized data use `npm run dev` or `npm run build`; validate with `npm run data:validate`. The CI workflow builds only the synthetic fixture and saves a seven-day demo artifact. It does not publish a website.
-
-Read [the data contract](docs/data-contract.md) and [deployment guide](docs/deployment.md).
+React dashboard source exported from the reviewed local Data app on November 30, 2026.
 
 ## Included
 
@@ -35,11 +12,11 @@ Live Linear records (`src/data.json`), generated dashboards, refresh evidence, d
 
 ## Build requirements
 
-Real-data builds require an authorized `src/data.json`, intentionally ignored by Git. Obtain it through the original reviewed refresh workflow. Preserve its actual app ID, source requests, timestamps and metric definitions. Do not commit operational data or credentials. The sample fixture is not an operational snapshot.
+This export requires an authorized `src/data.json` snapshot, intentionally ignored by Git. Obtain it through the approved original dashboard refresh workflow. Do not commit operational data or credentials.
 
-The portable build uses the included Vite/React source and does not need the Data plugin. Preserve protected runtime files; verify them with `npm run verify:runtime`. Shared Data/ChatGPT refresh and export handoffs remain available, but a standalone Linear integration is not configured.
+The current build depends on the installed OpenAI Data plugin source-build helper and its supported Node toolchain. A clone alone is not runnable: no development fixture or standalone build migration is supplied. Install declared dependencies using the applicable lockfile, then use the Data source-build helper with `--source` against this folder. Preserve protected runtime files and verify them with `node scripts/verify-protected-runtime.mjs`.
 
-Keep the original authoring app for operational refreshes during migration. A build includes its snapshot, so real-data builds require an approved authenticated host. Repository privacy does not establish website access controls. This change does not configure production hosting, SSO, shared presentation storage or scheduled refreshes. Static hosting preserves edits per browser; shared editable presentation needs the authenticated Sites backend or another designed persistence service.
+Keep the original authoring app for data refresh and deployment until a portable build and authorized data integration are configured. This source repository does not automatically deploy a dashboard or enable GitHub Pages.
 
 ## Making changes
 
